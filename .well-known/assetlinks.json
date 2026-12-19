@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.rw.tikir_proje",
+      "sha256_cert_fingerprints": [
+        "ab:3a:02:27:94:82:b1:f1:6d:f6:c3:b0:cf:99:83:ff:32:b3:55:07:60:0d:30:a4:15:ca:0e:17:15:03:54:cf"
+      ]
+    }
+  }
+]
